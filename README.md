@@ -1,5 +1,5 @@
 <h1 align="center">
-  A simple demo e-commerce, built with NextJS and Shopify: https://nextjs-shopify-omega.vercel.app/
+  A simple demo e-commerce, built with NextJS and Shopify
 </h1>
 
 ![Shopify Shop Frontpage](./media/frontpage.png)
@@ -14,7 +14,7 @@
 - Graphql
 - Styled Components
 
-### If this project helped you, please consider giving it a star! It would mean a lot to me :)
+### If this project helped you, please consider giving it a star!
 
 ## 🚀 Quick start
 
@@ -24,7 +24,7 @@
 
     ```sh
     # clone the project using Git
-    git clone https://github.com/escapemanuele/nextjs-shopify  your-project-name
+    git clone https://github.com/Nabeel70/EscapeMan-Shopify-Store  your-project-name
     ```
 
 2.  **Install the packages**

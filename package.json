@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "author": {
-    "email": "escapemanuele@gmail.com",
-    "name": "Emanuele Buccelli"
+    "email": "nabeel.amin96@gmail.com",
+    "name": "Muhammad Nabeel Amin"
   },
   "scripts": {
     "dev": "npx next dev",
