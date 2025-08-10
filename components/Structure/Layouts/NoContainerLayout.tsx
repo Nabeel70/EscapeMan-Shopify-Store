@@ -10,7 +10,7 @@ import FooterContainer from "../Footer/FooterContainer";
 const NoContainerLayout = (props) => (
   <>
     <Header
-      brand="Escapemanuele Store"
+      brand="Nabeel70 Store"
       rightLinks={<HeaderLinks />}
       mobileLinks={<HeaderMobileLinks />}
       fixed

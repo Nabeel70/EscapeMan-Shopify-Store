@@ -20,7 +20,7 @@ const AccountPage = () => {
   return (
     <>
       <Head>
-        <title>Account | @escapemanuele shop</title>
+        <title>Account | @Nabeel70 shop</title>
       </Head>
       <PageTitle>My account</PageTitle>
       {user && (

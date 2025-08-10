@@ -15,7 +15,7 @@ import FooterContainer from "../Footer/FooterContainer";
 const PageLayout = (props) => (
   <StyledPage>
     <Header
-      brand="Escapemanuele Store"
+      brand="Nabeel70 Store"
       rightLinks={<HeaderLinks />}
       mobileLinks={<HeaderMobileLinks />}
       fixed

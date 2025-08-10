@@ -8,7 +8,7 @@ const Contacts = () => {
   return (
     <>
       <Head>
-        <title>Contacts | @escapemanuele shop</title>
+        <title>Contacts | @Nabeel70 shop</title>
       </Head>
       <PageTitle>Contact me</PageTitle>
       {/* <PageSubtitle>

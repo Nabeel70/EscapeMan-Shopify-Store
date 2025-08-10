@@ -8,7 +8,7 @@ const HowItWorks = () => {
   return (
     <>
       <Head>
-        <title>How it works | @escapemanuele Store </title>
+        <title>How it works | @Nabeel70 Store </title>
       </Head>
       <IntroductionWrapper>Explanation...</IntroductionWrapper>
 

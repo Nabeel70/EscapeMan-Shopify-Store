@@ -17,7 +17,7 @@ const Faq = () => {
   return (
     <>
       <Head>
-        <title>FAQ | @escapemanuele store</title>
+        <title>FAQ | @Nabeel70 store</title>
       </Head>
       <PageTitle>FAQ</PageTitle>
       <Sections

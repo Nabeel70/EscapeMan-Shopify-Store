@@ -29,7 +29,7 @@ const ContactsButtons = () => {
           color="whatsapp"
           target="_blank"
           title="Scrivimi su github!"
-          href="https://github.com/escapemanuele"
+          href="https://github.com/Nabeel70"
         >
           GITHUB
         </Button>

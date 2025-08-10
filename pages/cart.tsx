@@ -14,7 +14,7 @@ const CartPage: React.FC = () => {
   return (
     <>
       <Head>
-        <title>Cart | @escapemanuele shop</title>
+        <title>Cart | @Nabeel70 shop</title>
       </Head>
       {(() => {
         if (!data) {
